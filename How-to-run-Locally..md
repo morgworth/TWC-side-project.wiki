@@ -22,7 +22,7 @@ I roughly structured the project the same as that tutorial with a few modificati
 8. Now that the database is present, the next step is starting the server. This is done with 'manage.py' as well.  
    a. For Windows 10: 'py manage.py runserver'  
    b. For Mac: 'python3 manage.py runserver'  
-9. It should show in the command line that the server is currently running on localhost:8000. The first page of the application is located at localhost:8000/email/. Copy and paste this URL into a web broswer while the command line shows that the server is still running.
+9. It should show in the command line that the server is currently running on localhost:8000. The first page of the application is located at http://localhost:8000/email/. Copy and paste this URL into a web broswer while the command line shows that the server is still running.
 10. Once a proper kaiser-permanente email address is submitted, a mock email message will be sent to the console with a link that we need to copy and paste into the browser. The link is of this format:
 http://localhost:8000/validate/?&e=[hashed_value]
 11. On this page, input optional contact information then click "Count your Pledge!" to persist the pledge into the database.
