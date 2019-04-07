@@ -24,6 +24,6 @@ I roughly structured the project the same as that tutorial with a few modificati
    b. For Mac: 'python3 manage.py runserver'  
 9. It should show in the command line that the server is currently running on localhost:8000. The first page of the application is located at localhost:8000/email/. Copy and paste this URL into a web broswer while the command line shows that the server is still running.
 10. Once a proper kaiser-permanente email address is submitted, a mock email message will be sent to the console with a link that we need to copy and paste into the browser. The link is of this format:
-http://localhost:8000/validate/?&e=<hashed value>
+http://localhost:8000/validate/?&e=[hashed value]
 11. On this page, input optional contact information the press the final button to persist the pledge into the database.
 12. You should now be redirected back to the beginning page.
