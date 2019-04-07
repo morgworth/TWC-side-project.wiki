@@ -17,7 +17,7 @@ I roughly structured the project the same as that tutorial with a few modificati
       'py manage.py makemigrations'  
       'py manage.py migrate'  
    b. For Mac:  
-      'python3 manage.py makemigrations'    
+      'python3 manage.py makemigrations'  
       'python3 manage.py migrate'    
 8. Now that the database is present, the next step is starting the server. This is done with 'manage.py' as well.  
    a. For Windows 10: 'py manage.py runserver'  
