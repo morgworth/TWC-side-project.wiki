@@ -13,10 +13,12 @@ I roughly structured the project the same as that tutorial with a few modificati
    b. For Mac: In bash, run 'Source ./venv/bin/activate'
 6. Once the virtual environment is activated, go into the strike_pledge directory.
 7. Now the built-in database has to be created. This database will be changed out in production. It's currently there to get this prototype running and to demonstrate data-persistence. This is done with 'manage.py' in the current directory. You have to use the python command to get it running. Run these two commands:  
-   a. For Windows 10: 'py manage.py makemigrations'  
-                      'py manage.py migrate'  
-   b. For Mac: 'python3 manage.py makemigrations'  
-               'python3 manage.py migrate'  
+   a. For Windows 10:  
+      'py manage.py makemigrations'  
+      'py manage.py migrate'  
+   b. For Mac:  
+      'python3 manage.py makemigrations'    
+      'python3 manage.py migrate'    
 8. Now that the database is present, the next step is starting the server. This is done with 'manage.py' as well.  
    a. For Windows 10: 'py manage.py runserver'  
    b. For Mac: 'python3 manage.py runserver'  
