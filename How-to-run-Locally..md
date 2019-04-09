@@ -7,10 +7,7 @@ I roughly structured the project the same as that tutorial with a few modificati
 2. Open up a command line tool for your operating system: bash in Mac/Linux or Powershell in Windows.
 3. Run 'pip install virtualenv'
 4. Go into the directory of the cloned repository.
-5. In this directory, there should be two subdirectories: strike_pledge and venv.
-   Activate the virtual environment in venv. If you aren't familiar with python, a virtual environment essentially is a container of all of the project's dependencies. This is done differently on Windows Systems and Unix-based systems like Linux and Mac.  
-   a. For Windows 10: In PowerShell, run './venv/Scripts/activate'  
-   b. For Mac: In bash, run 'Source ./venv/bin/activate'
+5. Run 'pip install django' then 'pip install django-rest-framework'
 6. Once the virtual environment is activated, go into the strike_pledge directory.
 7. Now the built-in database has to be created. This database will be changed out in production. It's currently there to get this prototype running and to demonstrate data-persistence. This is done with 'manage.py' in the current directory. You have to use the python command to get it running. Run these two commands:  
    a. For Windows 10:  
